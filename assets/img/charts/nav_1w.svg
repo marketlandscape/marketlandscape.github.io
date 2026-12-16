@@ -2,13 +2,13 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" width="144pt" height="60pt" viewBox="0 0 144 60" xmlns="http://www.w3.org/2000/svg" version="1.1">
-  <desc id="nav-meta">{"window":"1w","count":4,"labels":["09.12","11.12","14.12","16.12"],"tick_utc":["2026-12-09T11:59:12Z","2026-12-11T15:46:55Z","2026-12-14T14:53:59Z","2026-12-16T08:49:31Z"]}</desc>
+  <desc id="nav-meta">{"window":"1w","count":4,"labels":["10.12","12.12","14.12","16.12"],"tick_utc":["2026-12-10T03:38:49Z","2026-12-12T09:55:19Z","2026-12-14T14:53:59Z","2026-12-16T08:49:31Z"]}</desc>
 
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-16T08:49:32.638193</dc:date>
+    <dc:date>2026-12-16T21:23:32.137584</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -46,60 +46,57 @@ z
    <g id="line2d_1">
     <path d="M 5.76 42.96 
 L 138.24 42.96 
-" clip-path="url(#pb54fdb2fd6)" style="fill: none; stroke: #b2b2b2; stroke-opacity: 0.35; stroke-width: 0.5; stroke-linecap: square"/>
+" clip-path="url(#pbb3054b875)" style="fill: none; stroke: #b2b2b2; stroke-opacity: 0.35; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 5.76 33.12 
 L 138.24 33.12 
-" clip-path="url(#pb54fdb2fd6)" style="fill: none; stroke: #b2b2b2; stroke-opacity: 0.35; stroke-width: 0.5; stroke-linecap: square"/>
+" clip-path="url(#pbb3054b875)" style="fill: none; stroke: #b2b2b2; stroke-opacity: 0.35; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
     <path d="M 5.76 23.28 
 L 138.24 23.28 
-" clip-path="url(#pb54fdb2fd6)" style="fill: none; stroke: #b2b2b2; stroke-opacity: 0.35; stroke-width: 0.5; stroke-linecap: square"/>
+" clip-path="url(#pbb3054b875)" style="fill: none; stroke: #b2b2b2; stroke-opacity: 0.35; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
     <path d="M 5.76 13.44 
 L 138.24 13.44 
-" clip-path="url(#pb54fdb2fd6)" style="fill: none; stroke: #b2b2b2; stroke-opacity: 0.35; stroke-width: 0.5; stroke-linecap: square"/>
+" clip-path="url(#pbb3054b875)" style="fill: none; stroke: #b2b2b2; stroke-opacity: 0.35; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_5">
-    <path d="M 5.76 50.99928 
-L 18.34609 50.98944 
-L 47.387616 51.23052 
-L 61.966647 51.15672 
-L 77.221675 51.1518 
-L 104.544632 51.17148 
-L 123.446874 51.2502 
+    <path d="M 5.76 50.98944 
+L 37.850215 51.23052 
+L 53.959707 51.15672 
+L 70.816161 51.1518 
+L 101.007397 51.17148 
+L 121.893937 51.2502 
 L 138.24 51.26496 
-" clip-path="url(#pb54fdb2fd6)" style="fill: none; stroke: #bebebe; stroke-width: 0.6; stroke-linecap: round"/>
+" clip-path="url(#pbb3054b875)" style="fill: none; stroke: #bebebe; stroke-width: 0.6; stroke-linecap: round"/>
    </g>
    <g id="line2d_6">
-    <path d="M 5.76 48.08664 
-L 18.34609 47.83572 
-L 47.387616 48.14568 
-L 61.966647 47.96856 
-L 77.221675 47.89476 
-L 104.544632 48.02268 
-L 123.446874 48.3966 
+    <path d="M 5.76 47.83572 
+L 37.850215 48.14568 
+L 53.959707 47.96856 
+L 70.816161 47.89476 
+L 101.007397 48.02268 
+L 121.893937 48.3966 
 L 138.24 48.42612 
-" clip-path="url(#pb54fdb2fd6)" style="fill: none; stroke: #4a8dff; stroke-width: 0.6; stroke-linecap: round"/>
+" clip-path="url(#pbb3054b875)" style="fill: none; stroke: #4a8dff; stroke-width: 0.6; stroke-linecap: round"/>
    </g>
    <g id="line2d_7">
-    <path d="M 5.76 51.26496 
-L 18.34609 51.24036 
-L 47.387616 51.40764 
-L 61.966647 51.32892 
-L 77.221675 51.2994 
-L 104.544632 51.39288 
-L 123.446874 51.48144 
+    <path d="M 5.76 51.24036 
+L 37.850215 51.40764 
+L 53.959707 51.32892 
+L 70.816161 51.2994 
+L 101.007397 51.39288 
+L 121.893937 51.48144 
 L 138.24 51.53064 
-" clip-path="url(#pb54fdb2fd6)" style="fill: none; stroke: #f5841e; stroke-width: 0.7; stroke-linecap: round"/>
+" clip-path="url(#pbb3054b875)" style="fill: none; stroke: #f5841e; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pb54fdb2fd6">
+  <clipPath id="pbb3054b875">
    <rect x="5.76" y="3.6" width="132.48" height="49.2"/>
   </clipPath>
  </defs>
